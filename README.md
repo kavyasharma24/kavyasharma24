@@ -50,19 +50,19 @@
 
 ## 🔥 Featured Projects
 
-- **🧠 AI-Driven Industrial Knowledge Intelligence (Graph-Enhanced Agentic RAG)**  
+- **🧠 [AI-Driven Industrial Knowledge Intelligence (Graph-Enhanced Agentic RAG)](https://github.com/kavyasharma24/industrial-fault-diagnosis-rag)**  
   `Python` `XGBoost` `FAISS` `Sentence Transformers` `LangChain/LangGraph` `Groq API`  
   Fault diagnosis system combining ML prediction, semantic retrieval (384-dim embeddings), and a knowledge graph (27 nodes, 29 edges) to generate evidence-grounded troubleshooting insights.
 
-- **🔬 Skin Cancer Classification using Machine Learning**  
+- **🔬 [Skin Cancer Classification using Machine Learning](https://github.com/kavyasharma24/SKIN-CANCER-CLASSIFICATION)**  
   `Python` `TensorFlow` `Keras` `CNN` `OpenCV` `Flask`  
   CNN-based deep learning model achieving **94.28% test accuracy** for benign vs. malignant lesion classification, deployed via a real-time Flask web app. *(Published in IEEE Xplore)*
 
-- **🌐 OmniFetch – Multi-Agent Research System**  
+- **🌐 [OmniFetch – Multi-Agent Research System](https://github.com/kavyasharma24/OmniFetch)**  
   `Python` `LangGraph` `Groq` `Google Gemini` `Tavily` `BeautifulSoup` `Streamlit`  
   4-stage **Search–Read–Write–Critique** multi-agent pipeline integrating dual LLMs and web scraping to generate structured 500–700 word research reports.
 
-- **🎙️ AI Voice Detector**  
+- **🎙️ [AI Voice Detector](https://github.com/kavyasharma24/Ai-voice-detector-project)**  
   `Python` `FastAPI` `Scikit-learn` `Librosa` `Random Forest`  
   REST API distinguishing human vs. AI-generated audio across 5 languages using 22 extracted acoustic features (MFCCs, ZCR, spectral centroid) and a 200-estimator Random Forest model.
 
@@ -76,21 +76,4 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kavyasharma24&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kavyasharma24&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 <h3 align="center">✨ Building Today, Innovating Tomorrow! ✨</h3>
-```[cite: 1]
-
-### Note:
-- **LinkedIn & Email badges** aapke resume ke exact links (`kavyasharmawork24@gmail.com`, `linkedin.com/in/kavyasharma`) se link kar diye gaye hain[cite: 1].
-- Agar aap apne projects ke **direct GitHub repo links** add karna chahte hain, to unke titles ko `[Project Name](https://github.com/kavyasharma24/repo-name)` se replace kar sakte hain.
